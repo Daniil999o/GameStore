@@ -1,0 +1,67 @@
+﻿@model GameStore.Models.Game
+@{
+    ViewData["Title"] = "Информация об игре | CG Store";
+}
+
+<div class="container py-5">
+    <h1>@Model.Title</h1>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-4">
+            <img src="@Model.ImageUrl" class="img-fluid rounded" alt="@Model.Title">
+        </div>
+        <div class="col-md-8">
+            <dl class="row">
+                <dt class="col-sm-3">Описание:</dt>
+                <dd class="col-sm-9">@Model.Description</dd>
+
+                <dt class="col-sm-3">Цена:</dt>
+                <dd class="col-sm-9">@Model.Price.ToString("C")</dd>
+
+                <dt class="col-sm-3">Издатель:</dt>
+                <dd class="col-sm-9">@Model.Publisher</dd>
+
+                <dt class="col-sm-3">Жанр:</dt>
+                <dd class="col-sm-9">@Model.Genre</dd>
+
+                <dt class="col-sm-3">Дата выхода:</dt>
+                <dd class="col-sm-9">@Model.ReleaseDate.ToString("d")</dd>
+
+                <dt class="col-sm-3">Наличие:</dt>
+                <dd class="col-sm-9">
+                    @if (Model.InStock)
+                    {
+                        <span class="badge bg-success">В наличии</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Нет в наличии</span>
+                    }
+                </dd>
+            </dl>
+
+            <div class="mt-4">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <a asp-controller="Orders" asp-action="Create" asp-route-gameId="@Model.Id"
+                       class="btn btn-primary">Купить</a>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login" class="btn btn-primary">
+                        Войдите, чтобы купить
+                    </a>
+                }
+
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Редактировать</a>
+                    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Удалить</a>
+                }
+
+                <a asp-action="Index" class="btn btn-secondary">Назад к списку</a>
+            </div>
+        </div>
+    </div>
+</div>

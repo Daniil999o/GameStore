@@ -1,0 +1,48 @@
+﻿@model GameStore.Models.LoginViewModel
+@{
+    ViewData["Title"] = "Вход | CG Store";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-6">
+        <div class="card">
+                <!-- Остальной код без изменений -->
+                <div class="card-header">
+                    <h2 class="text-center">Вход в CG Store</h2>
+                </div>
+                <!-- Остальной код без изменений -->
+            <div class="card-body">
+                <form method="post">
+                    <div asp-validation-summary="All" class="text-danger"></div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Email"></label>
+                        <input asp-for="Email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Password"></label>
+                        <input asp-for="Password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <div class="checkbox">
+                            <label asp-for="RememberMe">
+                                <input asp-for="RememberMe" />
+                                @Html.DisplayNameFor(m => m.RememberMe)
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Войти</button>
+                </form>
+
+                <div class="mt-3 text-center">
+                    <p>Нет аккаунта? <a asp-action="Register">Зарегистрируйтесь</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

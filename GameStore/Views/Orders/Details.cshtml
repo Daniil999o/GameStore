@@ -1,0 +1,111 @@
+﻿@model GameStore.Models.Order
+@{
+    ViewData["Title"] = "Детали заказа #" + Model.Id + " | CG Store";
+}
+
+<div class="container py-5">
+    <h1>Детали заказа #@Model.Id</h1>
+    <hr />
+
+    <div class="card mb-4">
+        <div class="card-header">
+            <h5>Информация о заказе</h5>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">Дата заказа:</dt>
+                <dd class="col-sm-9">@Model.OrderDate.ToString("dd.MM.yyyy HH:mm")</dd>
+
+                <dt class="col-sm-3">Статус:</dt>
+                <dd class="col-sm-9">
+                    <span class="badge @(Model.Status == "Новый" ? "bg-primary" :
+                                                                Model.Status == "Оплачен" ? "bg-success" :
+                                                                Model.Status == "Отменен" ? "bg-danger" : "bg-warning")">
+                        @Model.Status
+                    </span>
+                </dd>
+
+                <dt class="col-sm-3">Имя клиента:</dt>
+                <dd class="col-sm-9">@Model.CustomerName</dd>
+
+                <dt class="col-sm-3">Телефон:</dt>
+                <dd class="col-sm-9">@Model.Phone</dd>
+
+                <dt class="col-sm-3">Email:</dt>
+                <dd class="col-sm-9">@Model.Email</dd>
+
+                <dt class="col-sm-3">Адрес:</dt>
+                <dd class="col-sm-9">@Model.Address</dd>
+
+                <dt class="col-sm-3">Общая сумма:</dt>
+                <dd class="col-sm-9 fs-5 text-primary">@Model.TotalAmount.ToString("C")</dd>
+            </dl>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h5>Товары в заказе</h5>
+        </div>
+        <div class="card-body">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Игра</th>
+                        <th>Цена</th>
+                        <th>Количество</th>
+                        <th>Сумма</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.OrderItems)
+                    {
+                        <tr>
+                            <td>
+                                @if (item.Game != null)
+                                {
+                                    @item.Game.Title
+                                }
+                                else
+                                {
+                                    <span>Игра #@item.GameId</span>
+                                }
+                            </td>
+                            <td>@item.Price.ToString("C")</td>
+                            <td>@item.Quantity</td>
+                            <td>@((item.Price * item.Quantity).ToString("C"))</td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" class="text-end"><strong>Итого:</strong></td>
+                        <td><strong>@Model.TotalAmount.ToString("C")</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        @if (User.IsInRole("Admin") || Model.UserId == User.Identity?.Name)
+        {
+            <div class="btn-group">
+                @if (Model.Status == "Новый")
+                {
+                    <form method="post" asp-action="Pay" asp-route-id="@Model.Id" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-success">Отметить как оплаченный</button>
+                    </form>
+
+                    <form method="post" asp-action="Cancel" asp-route-id="@Model.Id" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-danger">Отменить заказ</button>
+                    </form>
+                }
+            </div>
+        }
+
+        <a asp-action="MyOrders" class="btn btn-secondary">Назад к моим заказам</a>
+    </div>
+</div>

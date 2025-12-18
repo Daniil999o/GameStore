@@ -1,0 +1,61 @@
+﻿@model List<GameStore.Models.Game>
+@{
+    ViewData["Title"] = "Каталог игр | CG Store";
+}
+
+<h1 class="mb-4">🎮 Каталог игр</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Фильтры</h5>
+            </div>
+            <div class="card-body">
+                <h6>Жанры</h6>
+                <div class="list-group">
+                    <a asp-action="Games" class="list-group-item list-group-item-action">Все жанры</a>
+                    @foreach (var genre in ViewBag.Genres)
+                    {
+                        <a asp-action="Games" asp-route-genre="@genre"
+                           class="list-group-item list-group-item-action">@genre</a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-9">
+        <div class="row">
+            @foreach (var game in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card game-card h-100">
+                        <img src="@game.ImageUrl" class="card-img-top game-image" alt="@game.Title">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">@game.Title</h5>
+                            <p class="card-text">@game.Publisher</p>
+                            <p class="card-text flex-grow-1">@game.Description?.Substring(0, Math.Min(100, game.Description.Length))...</p>
+
+                            <div class="price-section">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="h5 mb-0">@game.Price.ToString("C")</span>
+                                </div>
+
+                                <div class="btn-container">
+                                    <a asp-action="GameDetails" asp-route-id="@game.Id"
+                                       class="btn btn-outline-primary btn-sm">Подробнее</a>
+                                    @if (User.Identity.IsAuthenticated)
+                                    {
+                                        <a asp-controller="Orders" asp-action="Create" asp-route-gameId="@game.Id"
+                                           class="btn btn-primary btn-sm">Купить</a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,40 @@
+﻿@model GameStore.Models.Game
+@{
+    ViewData["Title"] = "Удалить игру | CG Store";
+}
+
+<div class="container py-5">
+    <h1 class="mb-4 text-danger">Удалить игру</h1>
+
+    <div class="alert alert-danger">
+        <h4>Вы уверены, что хотите удалить эту игру?</h4>
+        <p>Это действие нельзя отменить.</p>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-3">
+                    <img src="@Model.ImageUrl" alt="@Model.Title" class="img-fluid rounded">
+                </div>
+                <div class="col-md-9">
+                    <h3>@Model.Title</h3>
+                    <p><strong>Жанр:</strong> @Model.Genre</p>
+                    <p><strong>Издатель:</strong> @Model.Publisher</p>
+                    <p><strong>Цена:</strong> @Model.Price.ToString("C")</p>
+                    <p>@Model.Description</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-danger">
+                <i class="bi bi-trash"></i> Удалить
+            </button>
+            <a asp-action="Index" class="btn btn-secondary">Отмена</a>
+        </div>
+    </form>
+</div>

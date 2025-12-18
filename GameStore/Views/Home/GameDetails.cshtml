@@ -1,0 +1,117 @@
+﻿@model GameStore.Models.Game
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container py-5 game-details-page">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Model.ImageUrl" class="img-fluid rounded shadow game-image" alt="@Model.Title">
+        </div>
+        <div class="col-md-6">
+            <h1 class="display-5 mb-3">@Model.Title</h1>
+
+            <div class="mb-4">
+                <span class="badge bg-primary fs-6">@Model.Genre</span>
+                <span class="badge bg-success fs-6 ms-2">@Model.Publisher</span>
+                @if (Model.InStock)
+                {
+                    <span class="badge bg-success fs-6 ms-2">В наличии</span>
+                }
+                else
+                {
+                    <span class="badge bg-danger fs-6 ms-2">Нет в наличии</span>
+                }
+            </div>
+
+            <p class="lead mb-4">@Model.Description</p>
+
+            <div class="mb-4">
+                <h5>Информация об игре:</h5>
+                <ul class="list-unstyled">
+                    <li><strong>Дата выхода:</strong> @Model.ReleaseDate.ToString("d")</li>
+                    <li><strong>Издатель:</strong> @Model.Publisher</li>
+                    <li><strong>Жанр:</strong> @Model.Genre</li>
+                    <li><strong>Цена:</strong> <span class="h4 text-primary">@Model.Price.ToString("C")</span></li>
+                </ul>
+            </div>
+
+            <div class="btn-container mt-4">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <a asp-controller="Orders" asp-action="Create" asp-route-gameId="@Model.Id"
+                       class="btn btn-primary btn-lg">
+                        <i class="bi bi-cart-plus"></i> Купить сейчас
+                    </a>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg">
+                        <i class="bi bi-cart-plus"></i> Войдите, чтобы купить
+                    </a>
+                }
+
+                @* @if (User.IsInRole("Admin"))
+                {
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning btn-lg">
+                        <i class="bi bi-pencil"></i> Редактировать
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-lg">
+                        <i class="bi bi-trash"></i> Удалить
+                    </a>
+                } *@
+
+                <a asp-action="Index" class="btn btn-secondary btn-lg">
+                    <i class="bi bi-arrow-left"></i> Назад к списку
+                </a>
+            </div>
+
+            <div class="alert alert-info mt-4">
+                <i class="bi bi-info-circle"></i> <strong>Гарантия качества:</strong> Все игры лицензионные, с официальной поддержкой и гарантией.
+            </div>
+        </div>
+    </div>
+
+    <!-- Похожие игры -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3 class="mb-4">Похожие игры</h3>
+            <div class="row">
+                @if (ViewBag.SimilarGames != null && ((List<GameStore.Models.Game>)ViewBag.SimilarGames).Count > 0)
+                {
+                    @foreach (var similarGame in (List<GameStore.Models.Game>)ViewBag.SimilarGames)
+                    {
+                        <div class="col-md-4 mb-4">
+                            <div class="card game-card h-100">
+                                <img src="@similarGame.ImageUrl" class="card-img-top game-image" alt="@similarGame.Title">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">@similarGame.Title</h5>
+                                    <p class="card-text">@similarGame.Genre</p>
+                                    <p class="card-text h5 text-primary">@similarGame.Price.ToString("C")</p>
+
+                                    <div class="btn-container mt-2">
+                                        <a asp-action="GameDetails" asp-route-id="@similarGame.Id"
+                                           class="btn btn-outline-primary btn-sm">Подробнее</a>
+                                        @if (User.Identity.IsAuthenticated)
+                                        {
+                                            <a asp-controller="Orders" asp-action="Create" asp-route-gameId="@similarGame.Id"
+                                               class="btn btn-primary btn-sm">Купить</a>
+                                        }
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12">
+                        <div class="alert alert-info">
+                            Нет похожих игр в этом жанре
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

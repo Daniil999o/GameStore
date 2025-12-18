@@ -1,0 +1,888 @@
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\appsettings.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.runtime.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.endpoints.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.exe
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.deps.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.runtimeconfig.json
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\GameStore.pdb
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\danii\source\repos\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.AssemblyReference.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfoInputs.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfo.cs
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.CoreCompileInputs.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cs
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\scopedcss\bundle\GameStore.styles.css
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\scopedcss\projectbundle\GameStore.bundle.scp.css
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\gylvga9g8z-b9sayid5wm.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\lpitp8j8nc-61n19gt1b8.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\0p4vs1rxvc-xtxxf3hu2r.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\joevxzf0eh-bqjiyaj88i.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\ohp2lio7r5-c2jlpeoesf.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\pzj5u85eqk-erw9l3u2r3.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\kmm8trcgi9-aexeepp0ev.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\c6m10b51ir-d7shbmvgxk.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\kgw5776d88-ausgxo2sd3.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\k0qokywdkj-k8d9w2qqmf.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\tpma6rb22p-cosvhxvwiu.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\4976c6088s-ub07r2b239.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\loboe2w8jj-fvhpjtyr6v.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\xw9ccth5m7-b7pk76d08c.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\poqvmzypuc-fsbi9cje9m.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\iw4nxjbi7q-rzd6atqjts.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\xhn1lyunl7-ee0r1s7dh0.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\gaptfmsksp-dxx9fxp4il.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\yj9i8oktth-jd9uben2k1.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\qapiyqwuin-khv3u5hwcm.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\lejoj3poym-r4e9w2rdcm.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\ev4eblkcf7-lcd1t2u6c8.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\65904zgalb-c2oey78nd0.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\h03yr5i1p1-tdbxkamptv.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\0zdw55wmvp-j5mq2jizvt.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\y9ptqez787-06098lyss8.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\th504gox1f-nvvlpmu67g.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\plhd8od9us-s35ty4nyc5.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\94aj3rukrx-pj5nd1wqec.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\buhv480ko7-46ein0sx1k.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\vklcoerwe2-v0zj4ognzu.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\j583g1uou4-37tfw0ft22.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\mm7s8hx33t-hrwsygsryq.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\aqqbv2fl56-pk9g2wxc8p.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\qclgrw9u5q-ft3s53vfgj.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\1ovtpro1dg-6cfz1n2cew.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\sao1xyojcx-6pdc2jztkx.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\111cw3yzst-493y06b0oq.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\rnhmmtyap4-iovd86k7lj.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\m7x4qaubqd-vr1egmr9el.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\vckoii1hj1-kbrnm935zg.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\fr25dbo0x0-jj8uyg4cgr.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\x1g8g2ip5o-y7v9cxd14o.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\aonksmi41c-notf2xhcfb.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\wsrjpvie6g-h1s4sie4z3.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\f9ls2ndt1a-63fj8s7r0e.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\uem5zfhmnr-0j3bgjxly4.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\i7vxmkfgj4-47otxtyo56.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\7begcjchvp-4v8eqarkd7.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\744n6xh5ad-356vix0kms.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\lb5ea13xii-83jwlth58m.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\s8x3q680qe-mrlpezrjn3.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\6fozovv2om-lzl9nlhx6b.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\w18cypbhdz-ag7o75518u.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\uvy0fkmtqm-x0q3zqp4vz.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\9k67k6a5i4-0i3buxo5is.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\8rnxuj1t2p-o1o13a6vjx.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\dkl6qtwc7d-ttgo8qnofa.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\vfxavozyam-2z0ns9nrw6.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\brkv479nj8-muycvpuwrr.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\7ab6j3lwwj-87fc7y1x7t.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\cdqalkx605-mlv21k5csn.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\ldgtj4rifo-kxvq1cldti.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\compressed\w6cn1hn8ee-kxvq1cldti.gz
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.Up2Date
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\refint\GameStore.dll
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.pdb
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\GameStore.genruntimeconfig.cache
+C:\Users\danii\source\repos\GameStore\GameStore\obj\Debug\net9.0\ref\GameStore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\appsettings.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.runtime.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.endpoints.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.exe
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.deps.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.runtimeconfig.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\GameStore.pdb
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.AssemblyReference.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfoInputs.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfo.cs
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.CoreCompileInputs.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cs
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\bundle\GameStore.styles.css
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\projectbundle\GameStore.bundle.scp.css
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\gylvga9g8z-b9sayid5wm.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\lpitp8j8nc-61n19gt1b8.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\0p4vs1rxvc-xtxxf3hu2r.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\joevxzf0eh-bqjiyaj88i.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\ohp2lio7r5-c2jlpeoesf.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\pzj5u85eqk-erw9l3u2r3.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\kmm8trcgi9-aexeepp0ev.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\c6m10b51ir-d7shbmvgxk.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\kgw5776d88-ausgxo2sd3.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\k0qokywdkj-k8d9w2qqmf.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\tpma6rb22p-cosvhxvwiu.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\4976c6088s-ub07r2b239.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\loboe2w8jj-fvhpjtyr6v.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\xw9ccth5m7-b7pk76d08c.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\poqvmzypuc-fsbi9cje9m.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\iw4nxjbi7q-rzd6atqjts.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\xhn1lyunl7-ee0r1s7dh0.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\gaptfmsksp-dxx9fxp4il.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\yj9i8oktth-jd9uben2k1.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\qapiyqwuin-khv3u5hwcm.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\lejoj3poym-r4e9w2rdcm.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\ev4eblkcf7-lcd1t2u6c8.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\65904zgalb-c2oey78nd0.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\h03yr5i1p1-tdbxkamptv.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\0zdw55wmvp-j5mq2jizvt.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\y9ptqez787-06098lyss8.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\th504gox1f-nvvlpmu67g.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\plhd8od9us-s35ty4nyc5.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\94aj3rukrx-pj5nd1wqec.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\buhv480ko7-46ein0sx1k.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\vklcoerwe2-v0zj4ognzu.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\j583g1uou4-37tfw0ft22.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\mm7s8hx33t-hrwsygsryq.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\aqqbv2fl56-pk9g2wxc8p.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\qclgrw9u5q-ft3s53vfgj.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\1ovtpro1dg-6cfz1n2cew.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\sao1xyojcx-6pdc2jztkx.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\111cw3yzst-493y06b0oq.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\rnhmmtyap4-iovd86k7lj.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\m7x4qaubqd-vr1egmr9el.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\vckoii1hj1-kbrnm935zg.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\fr25dbo0x0-jj8uyg4cgr.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\x1g8g2ip5o-y7v9cxd14o.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\aonksmi41c-notf2xhcfb.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\wsrjpvie6g-h1s4sie4z3.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\f9ls2ndt1a-63fj8s7r0e.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\uem5zfhmnr-0j3bgjxly4.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\i7vxmkfgj4-47otxtyo56.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\7begcjchvp-4v8eqarkd7.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\744n6xh5ad-356vix0kms.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\lb5ea13xii-83jwlth58m.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\s8x3q680qe-mrlpezrjn3.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\6fozovv2om-lzl9nlhx6b.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\w18cypbhdz-ag7o75518u.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\uvy0fkmtqm-x0q3zqp4vz.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\9k67k6a5i4-0i3buxo5is.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\8rnxuj1t2p-o1o13a6vjx.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\dkl6qtwc7d-ttgo8qnofa.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\vfxavozyam-2z0ns9nrw6.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\brkv479nj8-muycvpuwrr.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\7ab6j3lwwj-87fc7y1x7t.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\cdqalkx605-mlv21k5csn.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\ldgtj4rifo-kxvq1cldti.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\compressed\w6cn1hn8ee-kxvq1cldti.gz
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.Up2Date
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\refint\GameStore.dll
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.pdb
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\GameStore.genruntimeconfig.cache
+C:\Users\unecr\OneDrive\Рабочий стол\ShitSite\GameStore\obj\Debug\net9.0\ref\GameStore.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\appsettings.Development.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\appsettings.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.runtime.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.endpoints.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.exe
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.deps.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.runtimeconfig.json
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\GameStore.pdb
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Azure.Core.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Azure.Identity.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Humanizer.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.ClientModel.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.CodeDom.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Memory.Data.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\ShitSite\ShitSite\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.AssemblyReference.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.GeneratedMSBuildEditorConfig.editorconfig
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfoInputs.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfo.cs
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.CoreCompileInputs.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.MvcApplicationPartsAssemblyInfo.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cs
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\bundle\GameStore.styles.css
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\scopedcss\projectbundle\GameStore.bundle.scp.css
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\gylvga9g8z-b9sayid5wm.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\lpitp8j8nc-61n19gt1b8.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\0p4vs1rxvc-xtxxf3hu2r.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\joevxzf0eh-bqjiyaj88i.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\ohp2lio7r5-c2jlpeoesf.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\pzj5u85eqk-erw9l3u2r3.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\kmm8trcgi9-aexeepp0ev.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\c6m10b51ir-d7shbmvgxk.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\kgw5776d88-ausgxo2sd3.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\k0qokywdkj-k8d9w2qqmf.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\tpma6rb22p-cosvhxvwiu.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\4976c6088s-ub07r2b239.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\loboe2w8jj-fvhpjtyr6v.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\xw9ccth5m7-b7pk76d08c.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\poqvmzypuc-fsbi9cje9m.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\iw4nxjbi7q-rzd6atqjts.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\xhn1lyunl7-ee0r1s7dh0.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\gaptfmsksp-dxx9fxp4il.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\yj9i8oktth-jd9uben2k1.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\qapiyqwuin-khv3u5hwcm.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\lejoj3poym-r4e9w2rdcm.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\ev4eblkcf7-lcd1t2u6c8.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\65904zgalb-c2oey78nd0.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\h03yr5i1p1-tdbxkamptv.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\0zdw55wmvp-j5mq2jizvt.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\y9ptqez787-06098lyss8.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\th504gox1f-nvvlpmu67g.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\plhd8od9us-s35ty4nyc5.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\94aj3rukrx-pj5nd1wqec.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\buhv480ko7-46ein0sx1k.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\vklcoerwe2-v0zj4ognzu.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\j583g1uou4-37tfw0ft22.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\mm7s8hx33t-hrwsygsryq.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\aqqbv2fl56-pk9g2wxc8p.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\qclgrw9u5q-ft3s53vfgj.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\1ovtpro1dg-6cfz1n2cew.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\sao1xyojcx-6pdc2jztkx.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\111cw3yzst-493y06b0oq.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\rnhmmtyap4-iovd86k7lj.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\m7x4qaubqd-vr1egmr9el.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\vckoii1hj1-kbrnm935zg.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\fr25dbo0x0-jj8uyg4cgr.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\x1g8g2ip5o-y7v9cxd14o.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\aonksmi41c-notf2xhcfb.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\wsrjpvie6g-h1s4sie4z3.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\f9ls2ndt1a-63fj8s7r0e.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\uem5zfhmnr-0j3bgjxly4.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\i7vxmkfgj4-47otxtyo56.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\7begcjchvp-4v8eqarkd7.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\744n6xh5ad-356vix0kms.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\lb5ea13xii-83jwlth58m.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\s8x3q680qe-mrlpezrjn3.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\6fozovv2om-lzl9nlhx6b.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\w18cypbhdz-ag7o75518u.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\uvy0fkmtqm-x0q3zqp4vz.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\9k67k6a5i4-0i3buxo5is.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\8rnxuj1t2p-o1o13a6vjx.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\dkl6qtwc7d-ttgo8qnofa.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\vfxavozyam-2z0ns9nrw6.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\brkv479nj8-muycvpuwrr.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\7ab6j3lwwj-87fc7y1x7t.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\cdqalkx605-mlv21k5csn.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\ldgtj4rifo-kxvq1cldti.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\compressed\w6cn1hn8ee-kxvq1cldti.gz
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.development.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.csproj.Up2Date
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.dll
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\refint\GameStore.dll
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.pdb
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\GameStore.genruntimeconfig.cache
+F:\ShitSite\ShitSite\GameStore\obj\Debug\net9.0\ref\GameStore.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\appsettings.Development.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\appsettings.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.endpoints.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.staticwebassets.runtime.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.exe
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.deps.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.runtimeconfig.json
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\GameStore.pdb
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Azure.Core.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Azure.Identity.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Humanizer.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.ClientModel.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.CodeDom.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Memory.Data.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP Net\GameStore\GameStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.AssemblyReference.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfoInputs.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.AssemblyInfo.cs
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.CoreCompileInputs.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.MvcApplicationPartsAssemblyInfo.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.RazorAssemblyInfo.cs
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\scopedcss\bundle\GameStore.styles.css
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\scopedcss\projectbundle\GameStore.bundle.scp.css
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\gylvga9g8z-b9sayid5wm.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\lpitp8j8nc-61n19gt1b8.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\0p4vs1rxvc-xtxxf3hu2r.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\joevxzf0eh-bqjiyaj88i.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\ohp2lio7r5-c2jlpeoesf.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\pzj5u85eqk-erw9l3u2r3.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\kmm8trcgi9-aexeepp0ev.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\c6m10b51ir-d7shbmvgxk.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\kgw5776d88-ausgxo2sd3.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\k0qokywdkj-k8d9w2qqmf.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\tpma6rb22p-cosvhxvwiu.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\4976c6088s-ub07r2b239.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\loboe2w8jj-fvhpjtyr6v.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\xw9ccth5m7-b7pk76d08c.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\poqvmzypuc-fsbi9cje9m.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\iw4nxjbi7q-rzd6atqjts.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\xhn1lyunl7-ee0r1s7dh0.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\gaptfmsksp-dxx9fxp4il.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\yj9i8oktth-jd9uben2k1.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\qapiyqwuin-khv3u5hwcm.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\lejoj3poym-r4e9w2rdcm.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\ev4eblkcf7-lcd1t2u6c8.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\65904zgalb-c2oey78nd0.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\h03yr5i1p1-tdbxkamptv.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\0zdw55wmvp-j5mq2jizvt.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\y9ptqez787-06098lyss8.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\th504gox1f-nvvlpmu67g.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\plhd8od9us-s35ty4nyc5.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\94aj3rukrx-pj5nd1wqec.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\buhv480ko7-46ein0sx1k.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\vklcoerwe2-v0zj4ognzu.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\j583g1uou4-37tfw0ft22.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\mm7s8hx33t-hrwsygsryq.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\aqqbv2fl56-pk9g2wxc8p.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\qclgrw9u5q-ft3s53vfgj.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\1ovtpro1dg-6cfz1n2cew.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\sao1xyojcx-6pdc2jztkx.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\111cw3yzst-493y06b0oq.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\rnhmmtyap4-iovd86k7lj.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\m7x4qaubqd-vr1egmr9el.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\vckoii1hj1-kbrnm935zg.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\fr25dbo0x0-jj8uyg4cgr.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\x1g8g2ip5o-y7v9cxd14o.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\aonksmi41c-notf2xhcfb.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\wsrjpvie6g-h1s4sie4z3.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\f9ls2ndt1a-63fj8s7r0e.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\uem5zfhmnr-0j3bgjxly4.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\i7vxmkfgj4-47otxtyo56.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\7begcjchvp-4v8eqarkd7.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\744n6xh5ad-356vix0kms.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\lb5ea13xii-83jwlth58m.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\s8x3q680qe-mrlpezrjn3.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\6fozovv2om-lzl9nlhx6b.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\w18cypbhdz-ag7o75518u.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\uvy0fkmtqm-x0q3zqp4vz.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\9k67k6a5i4-0i3buxo5is.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\8rnxuj1t2p-o1o13a6vjx.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\dkl6qtwc7d-ttgo8qnofa.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\vfxavozyam-2z0ns9nrw6.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\brkv479nj8-muycvpuwrr.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\7ab6j3lwwj-87fc7y1x7t.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\cdqalkx605-mlv21k5csn.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\ldgtj4rifo-kxvq1cldti.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\compressed\w6cn1hn8ee-kxvq1cldti.gz
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.development.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.csproj.Up2Date
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.dll
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\refint\GameStore.dll
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.pdb
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\GameStore.genruntimeconfig.cache
+F:\ASP Net\GameStore\GameStore\obj\Debug\net9.0\ref\GameStore.dll
